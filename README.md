@@ -1,16 +1,21 @@
-## Hi there 👋
+# Francesco Leopizzi
 
-<!--
-**Francesco-Leopizzi/Francesco-Leopizzi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**MSc Student in Mechatronics Engineering | Politecnico di Torino**
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am a Master's student in Mechatronics Engineering at Politecnico di Torino, Italy.
+
+My GitHub profile is a technical portfolio dedicated to engineering projects, numerical simulations, and programming applications developed during my academic journey.
+
+## Technical Skills
+
+- **MATLAB** — Numerical computing and engineering analysis
+- **Simulink** — System modeling and simulation
+- **Python** — Scientific computing and programming
+
+## Education
+
+**Politecnico di Torino**  
+Master's Degree in Mechatronics Engineering  
+Turin, Italy
